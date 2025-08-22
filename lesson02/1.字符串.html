@@ -46,6 +46,10 @@
     var name =names.get('Tom');
     console.log(name);
     names.set('Smith',1234567);
+    var set = new Set([1,2,3,11,22,33]);
+    set.add(4);
+    set.delete(11);
+    console.log(set.has(22));
   </script>
 </head>
 <body>
